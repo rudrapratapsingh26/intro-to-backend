@@ -3,9 +3,13 @@ import { createPost, getPosts, updatePost, deletePost } from "../controllers/pos
 
 const router = Router();
 
-router.route("/create").post(createPost);
-router.route("/read").get(getPosts);
-router.route("/update/:id").patch(updatePost);
-router.route("/delete/:id").delete(deletePost);
+router.route("/")
+.get(getPosts)
+.post(createPost);
+
+router.route("/:id")
+.patch(updatePost)
+.delete(deletePost);
+
 
 export default router
