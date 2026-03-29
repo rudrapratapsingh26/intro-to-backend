@@ -1,0 +1,21 @@
+{
+  "name": "fcc",
+  "version": "1.0.0",
+  "description": "intro to backend",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node src/index.js",
+    "start": "nodemon src/index.js"
+  },
+  "keywords": [],
+  "author": "Rudra",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.3.3",
+    "nodemon": "^3.1.14"
+  }
+}
